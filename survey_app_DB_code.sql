@@ -1,5 +1,5 @@
-CREATE DATABASE survey_app;
-USE survey_app;
+CREATE DATABASE survey_app_first;
+USE survey_app_first;
 
 -- 1. Clients table
 CREATE TABLE clients (
